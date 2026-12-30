@@ -1,0 +1,1007 @@
+Review ID,Review Text,Sentiment Label
+1,Visited last weekend. Seating was comfortable for the whole family.,Positive
+2,First time at this place. Prices were far too high. The chairs were very uncomfortable! We left really upset.,Negative
+3,First time at this place. The zinger burger was dry and bland.,Negative
+4,The chicken karahi was dry and bland. Service was painfully slow. There was a bad smell near our seats. Please do better.,Negative
+5,It was not worth the money. The manager did not listen to our complaint. Save your money!,Negative
+6,Stopped by after work. Service took about the usual time. The place was moderately busy. It is fine if you are nearby.,Neutral
+7,First time at this place. The manager greeted us warmly.,Positive
+8,We were served without any delay. The bill was lower than I expected!,Positive
+9,First time at this place. Service was painfully slow. The portions were tiny for such a price. The tables were dirty.,Negative
+10,Visited last weekend. The seating was standard. The seekh kebab was decent but not memorable. The staff did their job.,Neutral
+11,The hot and sour soup was dry and bland. The portions were tiny for such a price. I will not be returning.,Negative
+12,Took my friends here. It was hot inside and the AC was not working. The zinger burger was a huge disappointment. Save your money!,Negative
+13,Visited last weekend. Our waiter was very polite. It was great value for money. The club sandwich exceeded my expectations. Highly recommended.,Positive
+14,"Stopped by after work. Although the servers were attentive but never pushy, the mutton handi was cold and tasteless, so overall it was a bad visit.",Negative
+15,"Went there for lunch. The chicken karahi was fresh and full of flavour, but they got our order wrong twice. An average visit overall.",Neutral
+16,Stopped by after work. I tried the chicken tikka; it was neither great nor bad.,Neutral
+17,Went there for lunch. We were served without any delay.,Positive
+18,We had a family dinner here. Our waiter ignored us repeatedly. I will not be returning.,Negative
+19,"Although nobody apologised for the mistake, I really loved the chocolate cake, so overall it was a great visit. Highly recommended.",Positive
+20,Nobody apologised for the mistake.,Negative
+21,Yummy and fresh.,Positive
+22,It was hot inside and the AC was not working. Their sushi platter was far too oily. We waited over an hour for our food.,Negative
+23,Went there for lunch. The grilled fish was cold and tasteless. Please do better.,Negative
+24,Stopped by after work. Our waiter ignored us repeatedly. There was a bad smell near our seats. The portions were tiny for such a price. I will not be returning.,Negative
+25,We had a family dinner here. Prices were very reasonable. The servers were attentive but never pushy. Five stars from me!,Positive
+26,They accept both cash and card. Our order arrived as described. It is fine if you are nearby.,Neutral
+27,"Stopped by after work. You must try the mutton handi, it is superb. It was great value for money. Seating was comfortable for the whole family. Highly recommended.",Positive
+28,We had a family dinner here. We could not finish the margherita pizza because it was so salty. They charged us for items we never ordered. The staff were rude and careless.,Negative
+29,It was great value for money. The outdoor area was lovely. The club sandwich was absolutely delicious. A wonderful experience overall.,Positive
+30,Took my friends here. The outdoor area was lovely. It was great value for money. A wonderful experience overall.,Positive
+31,There was a bad smell near our seats. They charged us for items we never ordered. Very disappointing overall.,Negative
+32,Prices were very reasonable. We enjoyed every bite of the steak. Seating was comfortable for the whole family.,Positive
+33,"We had a family dinner here. They accept both cash and card. Might visit again, might not.",Neutral
+34,Went there for lunch. Parking was available across the road. It is fine if you are nearby.,Neutral
+35,First time at this place. The deals are totally worth it. We left very happy.,Positive
+36,"The decor is simple. They accept both cash and card. Might visit again, might not.",Neutral
+37,Excellent food.,Positive
+38,Took my friends here. The place was spotless. We left very happy.,Positive
+39,We had a family dinner here. It was not worth the money.,Negative
+40,"We had a family dinner here. There was a bad smell near our seats, but the deals are totally worth it.",Neutral
+41,We had a family dinner here. The staff were friendly and helpful. Prices were very reasonable. The music was pleasant and not too loud. Will definitely come back!,Positive
+42,"Stopped by after work. Although the bill was lower than I expected, service was painfully slow, so overall it was a bad visit. Very disappointing overall.",Negative
+43,Seating was comfortable for the whole family. The team handled our requests with a smile. The deals are totally worth it. Five stars from me!,Positive
+44,The place was noisy and crowded.,Negative
+45,Took my friends here. Service was quick and smooth. The deals are totally worth it. A wonderful experience overall.,Positive
+46,"We had a family dinner here. The chairs were very uncomfortable, but service was quick and smooth.",Neutral
+47,First time at this place. The atmosphere was cozy and relaxing. The bill was lower than I expected.,Positive
+48,Stopped by after work. Prices were very reasonable. Service was quick and smooth. The hot and sour soup was fresh and full of flavour. Five stars from me!,Positive
+49,The chow mein was absolutely delicious. The deals are totally worth it. Highly recommended.,Positive
+50,Service took about the usual time. The chicken tikka was decent but not memorable. The bill was what we expected. An average visit overall.,Neutral
+51,We enjoyed every bite of the margherita pizza. The atmosphere was cozy and relaxing! We left very happy.,Positive
+52,Visited last weekend. It was hot inside and the AC was not working. They charged us for items we never ordered.,Negative
+53,First time at this place. I really loved the beef burger!,Positive
+54,Went there for lunch. The staff were rude and careless.,Negative
+55,"The outdoor area was lovely, but our waiter ignored us repeatedly.",Neutral
+56,We had a family dinner here. We waited over an hour for our food. We could not finish the fried rice because it was so salty.,Negative
+57,Visited last weekend. The place was noisy and crowded. Nobody apologised for the mistake. Very disappointing overall.,Negative
+58,Visited last weekend. Prices were very reasonable. We were served without any delay. The chicken tikka was cooked to perfection. Will definitely come back!,Positive
+59,Stopped by after work. The staff were friendly and helpful. The grilled fish was absolutely delicious. The outdoor area was lovely. Five stars from me!,Positive
+60,Superb taste.,Positive
+61,Took my friends here. The chow mein was burnt on the outside.,Negative
+62,Took my friends here. The bill was what we expected. Our order arrived as described. It is fine if you are nearby.,Neutral
+63,First time at this place. We could not finish the chicken karahi because it was so salty. Prices were far too high! Please do better.,Negative
+64,We had a family dinner here. The deals are totally worth it. The biryani was cooked to perfection. Will definitely come back!,Positive
+65,"We had a family dinner here. The place was noisy and crowded, but the hot and sour soup was absolutely delicious. It is fine if you are nearby.",Neutral
+66,Wonderful dinner.,Positive
+67,Stopped by after work. The deals are totally worth it. The team handled our requests with a smile. Five stars from me!,Positive
+68,Took my friends here. The chairs were very uncomfortable.,Negative
+69,We had a family dinner here. Their seekh kebab is the best I have had in a long time. The bill was lower than I expected. Our waiter was very polite. Five stars from me!,Positive
+70,"Took my friends here. Although the manager greeted us warmly, it was not worth the money, so overall it was a bad visit.",Negative
+71,Took my friends here. They charged us for items we never ordered. Service was painfully slow! Please do better.,Negative
+72,"The music was pleasant and not too loud. You must try the hot and sour soup, it is superb! Five stars from me!",Positive
+73,Visited last weekend. The club sandwich was dry and bland. They charged us for items we never ordered. I will not be returning.,Negative
+74,Visited last weekend. The garlic naan was cooked to perfection. The bill was lower than I expected. The outdoor area was lovely. We left very happy.,Positive
+75,The chocolate cake was burnt on the outside. The tables were dirty. I will not be returning.,Negative
+76,The outdoor area was lovely. The bill was lower than I expected. A wonderful experience overall.,Positive
+77,Visited last weekend. It was hot inside and the AC was not working. Save your money!,Negative
+78,First time at this place. Prices were far too high. The beef burger was a huge disappointment. Save your money!,Negative
+79,Stopped by after work. The staff were friendly and helpful. Their beef burger is the best I have had in a long time. The deals are totally worth it! A wonderful experience overall.,Positive
+80,Took my friends here. I tried the hot and sour soup; it was neither great nor bad. Our order arrived as described. An average visit overall.,Neutral
+81,"Took my friends here. Our order arrived as described. The place was moderately busy. Might visit again, might not.",Neutral
+82,First time at this place. The portions were tiny for such a price. It was hot inside and the AC was not working. I will not be returning.,Negative
+83,I really loved the steak. A wonderful experience overall.,Positive
+84,The grilled fish was cold and tasteless.,Negative
+85,First time at this place. We were served without any delay. Seating was comfortable for the whole family. Five stars from me!,Positive
+86,Went there for lunch. The music was pleasant and not too loud. We left very happy.,Positive
+87,Not disappointed at all.,Positive
+88,The staff were friendly and helpful. The deals are totally worth it! We left very happy.,Positive
+89,First time at this place. We were served without any delay. The beef burger was fresh and full of flavour. Seating was comfortable for the whole family.,Positive
+90,The portions were tiny for such a price. The chow mein was badly undercooked. I will not be returning.,Negative
+91,First time at this place. The washroom was filthy. They got our order wrong twice. We left really upset.,Negative
+92,Stopped by after work. Their steak was far too oily. The manager did not listen to our complaint.,Negative
+93,Went there for lunch. They charged us for items we never ordered.,Negative
+94,"You must try the fried rice, it is superb. Service was quick and smooth. We left very happy.",Positive
+95,First time at this place. The place was noisy and crowded. Nobody apologised for the mistake. Very disappointing overall.,Negative
+96,We had a family dinner here. The chicken tikka was fresh and full of flavour. The deals are totally worth it. We left very happy.,Positive
+97,Awful experience.,Negative
+98,Stopped by after work. I would never order the fried rice again. Very disappointing overall.,Negative
+99,Took my friends here. They got our order wrong twice. The portions were tiny for such a price! Save your money!,Negative
+100,We had a family dinner here. Nobody apologised for the mistake. There was a bad smell near our seats. Save your money!,Negative
+101,Visited last weekend. It was great value for money! Highly recommended.,Positive
+102,First time at this place. Their margherita pizza was far too oily. There was a bad smell near our seats! I will not be returning.,Negative
+103,The biryani was badly undercooked. The portions were tiny for such a price. We left really upset.,Negative
+104,"Took my friends here. The washroom was filthy, but the team handled our requests with a smile. It is fine if you are nearby.",Neutral
+105,Visited last weekend. They got our order wrong twice. The tables were dirty. We left really upset.,Negative
+106,Took my friends here. The music was pleasant and not too loud.,Positive
+107,It was hot inside and the AC was not working. We waited over an hour for our food! Please do better.,Negative
+108,Went there for lunch. The servers were attentive but never pushy. The bill was lower than I expected. The outdoor area was lovely. A wonderful experience overall.,Positive
+109,We had a family dinner here. Prices were very reasonable. A wonderful experience overall.,Positive
+110,"Took my friends here. The outdoor area was lovely, but it was not worth the money.",Neutral
+111,"Stopped by after work. Although the garlic naan tasted stale, we were served without any delay, so overall it was a great visit. We left very happy.",Positive
+112,"They accept both cash and card. The seekh kebab was average, nothing special.",Neutral
+113,The tables were dirty. Their margherita pizza was far too oily. The manager did not listen to our complaint. I will not be returning.,Negative
+114,"Stopped by after work. Although I would never order the zinger burger again, the bill was lower than I expected, so overall it was a great visit. Will definitely come back!",Positive
+115,Visited last weekend. Prices were very reasonable. We enjoyed every bite of the chicken tikka. The place was spotless. Will definitely come back!,Positive
+116,We had a family dinner here. The fried rice was cooked to perfection. We left very happy.,Positive
+117,Prices were far too high. Save your money!,Negative
+118,"Took my friends here. Although our waiter was very polite, prices were far too high, so overall it was a bad visit.",Negative
+119,"Although we were served without any delay, it was hot inside and the AC was not working, so overall it was a bad visit.",Negative
+120,"Went there for lunch. You must try the hot and sour soup, it is superb.",Positive
+121,Visited last weekend. The staff were rude and careless. The washroom was filthy. We left really upset.,Negative
+122,The decor looks beautiful. The deals are totally worth it! We left very happy.,Positive
+123,Our waiter was very polite. The beef burger tasted amazing. Highly recommended.,Positive
+124,The staff were rude and careless. The biryani was a huge disappointment. I will not be returning.,Negative
+125,Stopped by after work. Prices were very reasonable. The music was pleasant and not too loud. Will definitely come back!,Positive
+126,Stopped by after work. The staff were friendly and helpful. The alfredo pasta was absolutely delicious. Highly recommended.,Positive
+127,"We had a family dinner here. Although you must try the margherita pizza, it is superb, they charged us for items we never ordered, so overall it was a bad visit.",Negative
+128,Prices were very reasonable. The seekh kebab was absolutely delicious!,Positive
+129,We had a family dinner here. It was not worth the money. The tables were dirty.,Negative
+130,First time at this place. The manager did not listen to our complaint. There was a bad smell near our seats. Prices were far too high. I will not be returning.,Negative
+131,"Took my friends here. Although it was hot inside and the AC was not working, the bill was lower than I expected, so overall it was a great visit.",Positive
+132,Went there for lunch. The outdoor area was lovely! Will definitely come back!,Positive
+133,Went there for lunch. The chocolate cake was decent but not memorable. The staff did their job. Three stars.,Neutral
+134,Service was painfully slow. It was hot inside and the AC was not working.,Negative
+135,We had a family dinner here. It was great value for money. Seating was comfortable for the whole family.,Positive
+136,Visited last weekend. Prices were far too high. It was hot inside and the AC was not working.,Negative
+137,Went there for lunch. The music was pleasant and not too loud. Five stars from me!,Positive
+138,"Although the staff were rude and careless, the bill was lower than I expected, so overall it was a great visit. A wonderful experience overall.",Positive
+139,"We had a family dinner here. The chocolate cake was cooked to perfection, but it was not worth the money. It is fine if you are nearby.",Neutral
+140,It was great value for money. The decor looks beautiful. A wonderful experience overall.,Positive
+141,We waited over an hour for our food. The place was noisy and crowded! We left really upset.,Negative
+142,"Took my friends here. The team handled our requests with a smile. You must try the alfredo pasta, it is superb. Will definitely come back!",Positive
+143,First time at this place. The grilled fish tasted amazing. Prices were very reasonable.,Positive
+144,Stopped by after work. We enjoyed every bite of the chocolate cake. The team handled our requests with a smile. A wonderful experience overall.,Positive
+145,Visited last weekend. The beef burger was dry and bland. Please do better.,Negative
+146,Horrible taste.,Negative
+147,"Went there for lunch. The staff were rude and careless, but the deals are totally worth it.",Neutral
+148,There was a bad smell near our seats.,Negative
+149,Visited last weekend. Prices were about average for the area.,Neutral
+150,The deals are totally worth it. The beef burger exceeded my expectations. The outdoor area was lovely.,Positive
+151,Went there for lunch. Service was quick and smooth. Seating was comfortable for the whole family.,Positive
+152,We could not finish the chow mein because it was so salty. The staff were rude and careless. We left really upset.,Negative
+153,Stopped by after work. The bill was lower than I expected!,Positive
+154,Stopped by after work. The music was pleasant and not too loud. We were served without any delay! Five stars from me!,Positive
+155,The place was noisy and crowded. The garlic naan tasted stale. Very disappointing overall.,Negative
+156,First time at this place. The place was noisy and crowded. Our waiter ignored us repeatedly! We left really upset.,Negative
+157,"The zinger burger exceeded my expectations, but the place was noisy and crowded.",Neutral
+158,Our waiter ignored us repeatedly. We left really upset.,Negative
+159,"We had a family dinner here. Although we were served without any delay, the chairs were very uncomfortable, so overall it was a bad visit. Please do better.",Negative
+160,The music was pleasant and not too loud. The seekh kebab was fresh and full of flavour.,Positive
+161,The tables were dirty. Please do better.,Negative
+162,Went there for lunch. The hot and sour soup was fresh and full of flavour. Our waiter was very polite.,Positive
+163,We had a family dinner here. The margherita pizza was absolutely delicious. A wonderful experience overall.,Positive
+164,Stopped by after work. The washroom was filthy. The zinger burger was dry and bland. Save your money!,Negative
+165,Loved it!,Positive
+166,"The club sandwich tasted amazing, but the portions were tiny for such a price.",Neutral
+167,First time at this place. Their margherita pizza was far too oily. The manager did not listen to our complaint!,Negative
+168,"You must try the chocolate cake, it is superb. The bill was lower than I expected. The atmosphere was cozy and relaxing.",Positive
+169,Visited last weekend. Our waiter ignored us repeatedly. We could not finish the steak because it was so salty. Save your money!,Negative
+170,Stopped by after work. They charged us for items we never ordered.,Negative
+171,"Took my friends here. The place was moderately busy. The chocolate cake was average, nothing special.",Neutral
+172,Took my friends here. The place was spotless. The beef burger was fresh and full of flavour. The bill was lower than I expected!,Positive
+173,We had a family dinner here. They got our order wrong twice. The chairs were very uncomfortable. Prices were far too high. Very disappointing overall.,Negative
+174,Visited last weekend. The chicken karahi tasted amazing. We left very happy.,Positive
+175,Went there for lunch. We waited over an hour for our food. The portions were tiny for such a price. The place was noisy and crowded! Save your money!,Negative
+176,"The seekh kebab was badly undercooked, but our waiter was very polite. An average visit overall.",Neutral
+177,First time at this place. Our waiter ignored us repeatedly. There was a bad smell near our seats! Please do better.,Negative
+178,It was great value for money. Will definitely come back!,Positive
+179,The decor looks beautiful. Prices were very reasonable. Portions of kheer were generous and tasty. A wonderful experience overall.,Positive
+180,"The decor looks beautiful, but the portions were tiny for such a price. Might visit again, might not.",Neutral
+181,Took my friends here. I did not like the chocolate cake at all. Please do better.,Negative
+182,The servers were attentive but never pushy. Seating was comfortable for the whole family. The deals are totally worth it.,Positive
+183,I am not satisfied.,Negative
+184,Stopped by after work. It was great value for money. The outdoor area was lovely. The seekh kebab was absolutely delicious. We left very happy.,Positive
+185,We had a family dinner here. The washroom was filthy. They charged us for items we never ordered.,Negative
+186,Highly recommended!,Positive
+187,"Although the tables were dirty, the chow mein was fresh and full of flavour, so overall it was a great visit.",Positive
+188,Stopped by after work. The chairs were very uncomfortable. Service was painfully slow!,Negative
+189,Visited last weekend. The atmosphere was cozy and relaxing. Our waiter was very polite. Will definitely come back!,Positive
+190,Went there for lunch. The washroom was filthy! I will not be returning.,Negative
+191,The outdoor area was lovely. The bill was lower than I expected. The servers were attentive but never pushy! A wonderful experience overall.,Positive
+192,We had a family dinner here. They charged us for items we never ordered. The chocolate cake was dry and bland. Save your money!,Negative
+193,Went there for lunch. The staff were friendly and helpful. The sushi platter tasted amazing. A wonderful experience overall.,Positive
+194,Visited last weekend. The portions were tiny for such a price. There was a bad smell near our seats.,Negative
+195,"We had a family dinner here. Although prices were far too high, we enjoyed every bite of the club sandwich, so overall it was a great visit. We left very happy.",Positive
+196,"Went there for lunch. Although the place was noisy and crowded, prices were very reasonable, so overall it was a great visit.",Positive
+197,We had a family dinner here. The team handled our requests with a smile. We left very happy.,Positive
+198,Took my friends here. Seating was comfortable for the whole family. Five stars from me!,Positive
+199,Took my friends here. The portions were tiny for such a price. The chairs were very uncomfortable.,Negative
+200,"Went there for lunch. The team handled our requests with a smile, but the chicken karahi tasted stale.",Neutral
+201,"Visited last weekend. The bill was lower than I expected, but the washroom was filthy.",Neutral
+202,"Went there for lunch. Although the deals are totally worth it, they got our order wrong twice, so overall it was a bad visit.",Negative
+203,Went there for lunch. The tables were dirty. Our waiter ignored us repeatedly. The portions were tiny for such a price. I will not be returning.,Negative
+204,"We had a family dinner here. It was great value for money, but the chicken tikka tasted stale.",Neutral
+205,"Went there for lunch. Although the chow mein tasted amazing, the washroom was filthy, so overall it was a bad visit.",Negative
+206,"Went there for lunch. You must try the steak, it is superb. The team handled our requests with a smile.",Positive
+207,"Stopped by after work. Although the staff were friendly and helpful, it was hot inside and the AC was not working, so overall it was a bad visit. Save your money!",Negative
+208,Stopped by after work. Prices were far too high. Service was painfully slow. Save your money!,Negative
+209,Visited last weekend. They charged us for items we never ordered. There was a bad smell near our seats. Service was painfully slow! I will not be returning.,Negative
+210,Visited last weekend. The hot and sour soup was fresh and full of flavour. Prices were very reasonable! Five stars from me!,Positive
+211,First time at this place. It was great value for money. The team handled our requests with a smile! A wonderful experience overall.,Positive
+212,Took my friends here. The manager did not listen to our complaint. I did not like the biryani at all. Save your money!,Negative
+213,"Took my friends here. Although prices were very reasonable, nobody apologised for the mistake, so overall it was a bad visit. Please do better.",Negative
+214,The outdoor area was lovely. Will definitely come back!,Positive
+215,Stopped by after work. I would never order the kheer again.,Negative
+216,Took my friends here. The bill was lower than I expected. The atmosphere was cozy and relaxing. Highly recommended.,Positive
+217,We waited over an hour for our food. Very disappointing overall.,Negative
+218,Visited last weekend. The outdoor area was lovely. The manager greeted us warmly.,Positive
+219,Went there for lunch. The grilled fish tasted stale. I will not be returning.,Negative
+220,We were served without any delay. The bill was lower than I expected.,Positive
+221,Service was quick and smooth. We enjoyed every bite of the chicken karahi. Prices were very reasonable. We left very happy.,Positive
+222,Took my friends here. Service was quick and smooth. It was great value for money!,Positive
+223,Stopped by after work. The chicken tikka was absolutely delicious. Prices were very reasonable. Will definitely come back!,Positive
+224,It was not worth the money. Save your money!,Negative
+225,We had a family dinner here. It was not worth the money. Save your money!,Negative
+226,We had a family dinner here. The place was spotless. Highly recommended.,Positive
+227,We had a family dinner here. The staff were friendly and helpful.,Positive
+228,The steak was cold and tasteless. The place was noisy and crowded.,Negative
+229,We had a family dinner here. Their chocolate cake was far too oily. Prices were far too high. Save your money!,Negative
+230,Stopped by after work. We were served without any delay. The decor looks beautiful! Highly recommended.,Positive
+231,Took my friends here. The alfredo pasta was fresh and full of flavour. Prices were very reasonable! We left very happy.,Positive
+232,Visited last weekend. Our waiter ignored us repeatedly. It was not worth the money. We left really upset.,Negative
+233,Visited last weekend. The tables were dirty. The portions were tiny for such a price. The manager did not listen to our complaint. Save your money!,Negative
+234,Prices were very reasonable. We were served without any delay. The decor looks beautiful!,Positive
+235,They charged us for items we never ordered. The place was noisy and crowded. We left really upset.,Negative
+236,Took my friends here. The washroom was filthy. Our waiter ignored us repeatedly. The caesar salad was burnt on the outside. Save your money!,Negative
+237,Visited last weekend. Parking was available across the road. The club sandwich was okay. Prices were about average for the area. Three stars.,Neutral
+238,Very disappointing.,Negative
+239,Stopped by after work. They charged us for items we never ordered. We waited over an hour for our food!,Negative
+240,There was a bad smell near our seats. They charged us for items we never ordered.,Negative
+241,Took my friends here. Service was quick and smooth. The chocolate cake was cooked to perfection. Highly recommended.,Positive
+242,The chicken tikka was badly undercooked! I will not be returning.,Negative
+243,Visited last weekend. The tables were dirty. The beef burger was cold and tasteless. I will not be returning.,Negative
+244,"Although it was great value for money, the place was noisy and crowded, so overall it was a bad visit. Save your money!",Negative
+245,The washroom was filthy. The manager did not listen to our complaint.,Negative
+246,Took my friends here. Portions of chicken tikka were generous and tasty. It was great value for money. We were served without any delay. Highly recommended.,Positive
+247,Our waiter ignored us repeatedly. The portions were tiny for such a price!,Negative
+248,Stopped by after work. The caesar salad was cooked to perfection. The music was pleasant and not too loud. We were served without any delay. Five stars from me!,Positive
+249,"Stopped by after work. Although the beef burger was a huge disappointment, the staff were friendly and helpful, so overall it was a great visit.",Positive
+250,The outdoor area was lovely. We enjoyed every bite of the chow mein. Prices were very reasonable. Five stars from me!,Positive
+251,Stopped by after work. The margherita pizza was decent but not memorable.,Neutral
+252,"Stopped by after work. It was hot inside and the AC was not working, but the bill was lower than I expected.",Neutral
+253,"Went there for lunch. The manager greeted us warmly, but the chairs were very uncomfortable. Three stars.",Neutral
+254,"Visited last weekend. Our waiter ignored us repeatedly, but it was great value for money.",Neutral
+255,Visited last weekend. The margherita pizza was badly undercooked. The portions were tiny for such a price. I will not be returning.,Negative
+256,First time at this place. The staff were rude and careless. Prices were far too high.,Negative
+257,It was hot inside and the AC was not working. The zinger burger was cold and tasteless. Save your money!,Negative
+258,The atmosphere was cozy and relaxing. The caesar salad tasted amazing.,Positive
+259,The portions were tiny for such a price! Save your money!,Negative
+260,First time at this place. It was great value for money. We were served without any delay. Their chocolate cake is the best I have had in a long time!,Positive
+261,Went there for lunch. The atmosphere was cozy and relaxing.,Positive
+262,Took my friends here. The hot and sour soup was decent but not memorable. The waiter was neither friendly nor rude. The seating was standard.,Neutral
+263,We had a family dinner here. The atmosphere was cozy and relaxing. Their garlic naan is the best I have had in a long time.,Positive
+264,"Took my friends here. Although the place was noisy and crowded, the bill was lower than I expected, so overall it was a great visit.",Positive
+265,First time at this place. The music was pleasant and not too loud. It was great value for money.,Positive
+266,The portions were tiny for such a price. The place was noisy and crowded. Very disappointing overall.,Negative
+267,Seating was comfortable for the whole family. The deals are totally worth it. The margherita pizza tasted amazing.,Positive
+268,"We had a family dinner here. Although the decor looks beautiful, it was not worth the money, so overall it was a bad visit. Very disappointing overall.",Negative
+269,We had a family dinner here. The seating was standard.,Neutral
+270,The zinger burger was dry and bland. The portions were tiny for such a price. We waited over an hour for our food.,Negative
+271,It was okay.,Neutral
+272,They charged us for items we never ordered. It was hot inside and the AC was not working. The mutton handi was cold and tasteless. Please do better.,Negative
+273,Our waiter ignored us repeatedly. They charged us for items we never ordered. There was a bad smell near our seats. Save your money!,Negative
+274,"First time at this place. You must try the fried rice, it is superb. The atmosphere was cozy and relaxing. Service was quick and smooth.",Positive
+275,"Service was quick and smooth. You must try the beef burger, it is superb. A wonderful experience overall.",Positive
+276,Took my friends here. They charged us for items we never ordered. There was a bad smell near our seats.,Negative
+277,We had a family dinner here. Service was quick and smooth. We left very happy.,Positive
+278,It was great value for money. A wonderful experience overall.,Positive
+279,"Although it was hot inside and the AC was not working, the bill was lower than I expected, so overall it was a great visit. We left very happy.",Positive
+280,Visited last weekend. The garlic naan tasted stale. They got our order wrong twice. Save your money!,Negative
+281,Stopped by after work. The decor looks beautiful. The deals are totally worth it.,Positive
+282,"Went there for lunch. Although the manager greeted us warmly, it was not worth the money, so overall it was a bad visit.",Negative
+283,Went there for lunch. The music was pleasant and not too loud! We left very happy.,Positive
+284,First time at this place. They charged us for items we never ordered. The chairs were very uncomfortable. Please do better.,Negative
+285,Went there for lunch. We could not finish the chicken tikka because it was so salty. Very disappointing overall.,Negative
+286,"Went there for lunch. The place was spotless, but the fried rice was dry and bland.",Neutral
+287,We ordered the zinger burger and it was fine. The waiter was neither friendly nor rude.,Neutral
+288,Visited last weekend. They charged us for items we never ordered. Service was painfully slow. Very disappointing overall.,Negative
+289,Nobody apologised for the mistake. The chairs were very uncomfortable. Very disappointing overall.,Negative
+290,Went there for lunch. I really loved the garlic naan. Prices were very reasonable! Highly recommended.,Positive
+291,Took my friends here. The deals are totally worth it. Portions of chicken karahi were generous and tasty. Highly recommended.,Positive
+292,"Stopped by after work. We were served without any delay, but We could not finish the fried rice because it was so salty. Three stars.",Neutral
+293,"Visited last weekend. They charged us for items we never ordered, but the margherita pizza was fresh and full of flavour.",Neutral
+294,Went there for lunch. I did not like the margherita pizza at all. Prices were far too high. We left really upset.,Negative
+295,I would never order the hot and sour soup again. The staff were rude and careless. The place was noisy and crowded.,Negative
+296,Our waiter ignored us repeatedly. They charged us for items we never ordered. Very disappointing overall.,Negative
+297,"Although prices were very reasonable, we waited over an hour for our food, so overall it was a bad visit.",Negative
+298,Stopped by after work. Our waiter ignored us repeatedly!,Negative
+299,First time at this place. The servers were attentive but never pushy.,Positive
+300,"Seating was comfortable for the whole family, but the portions were tiny for such a price. Might visit again, might not.",Neutral
+301,Stopped by after work. The music was pleasant and not too loud. The kheer was fresh and full of flavour. The staff were friendly and helpful. Five stars from me!,Positive
+302,Stopped by after work. It was great value for money. The manager greeted us warmly!,Positive
+303,First time at this place. We enjoyed every bite of the margherita pizza.,Positive
+304,The place was noisy and crowded. I will not be returning.,Negative
+305,The bill was lower than I expected. The atmosphere was cozy and relaxing.,Positive
+306,Went there for lunch. They accept both cash and card. The margherita pizza was okay. Parking was available across the road. An average visit overall.,Neutral
+307,Stopped by after work. It was great value for money. The atmosphere was cozy and relaxing. We left very happy.,Positive
+308,Nothing special.,Neutral
+309,Stopped by after work. Prices were very reasonable. The outdoor area was lovely. The servers were attentive but never pushy.,Positive
+310,"Although there was a bad smell near our seats, the deals are totally worth it, so overall it was a great visit.",Positive
+311,First time at this place. The grilled fish tasted amazing. It was great value for money.,Positive
+312,First time at this place. We ordered the club sandwich and it was fine. The seating was standard. It is fine if you are nearby.,Neutral
+313,Visited last weekend. The fried rice was badly undercooked. It was not worth the money. The chairs were very uncomfortable.,Negative
+314,"The alfredo pasta was dry and bland, but service was quick and smooth. Might visit again, might not.",Neutral
+315,Took my friends here. Nobody apologised for the mistake. I will not be returning.,Negative
+316,We had a family dinner here. It was great value for money. Our waiter was very polite!,Positive
+317,Great service!,Positive
+318,"Although the margherita pizza tasted stale, the outdoor area was lovely, so overall it was a great visit.",Positive
+319,Went there for lunch. The zinger burger was a huge disappointment! Save your money!,Negative
+320,Went there for lunch. The tables were dirty! Please do better.,Negative
+321,Service was quick and smooth. Their biryani is the best I have had in a long time. We left very happy.,Positive
+322,First time at this place. The music was pleasant and not too loud. The servers were attentive but never pushy. The bill was lower than I expected.,Positive
+323,We had a family dinner here. The place was moderately busy. The waiter was neither friendly nor rude. Three stars.,Neutral
+324,Visited last weekend. Prices were very reasonable. Their kheer is the best I have had in a long time. The outdoor area was lovely! We left very happy.,Positive
+325,Went there for lunch. I would never order the chow mein again. The portions were tiny for such a price.,Negative
+326,Went there for lunch. The washroom was filthy. I would never order the kheer again.,Negative
+327,We ordered the alfredo pasta and it was fine. The staff did their job. Parking was available across the road. It is fine if you are nearby.,Neutral
+328,Their chow mein was far too oily. Prices were far too high. Very disappointing overall.,Negative
+329,Visited last weekend. Prices were very reasonable. We were served without any delay. The place was spotless. A wonderful experience overall.,Positive
+330,Stopped by after work. They got our order wrong twice!,Negative
+331,Went there for lunch. The staff did their job. I tried the alfredo pasta; it was neither great nor bad. Three stars.,Neutral
+332,Visited last weekend. The mutton handi was badly undercooked. They charged us for items we never ordered! We left really upset.,Negative
+333,"It was not worth the money, but the manager greeted us warmly.",Neutral
+334,We had a family dinner here. It was not worth the money. The kheer was a huge disappointment!,Negative
+335,Stopped by after work. We enjoyed every bite of the fried rice. Highly recommended.,Positive
+336,First time at this place. Nobody apologised for the mistake. I will not be returning.,Negative
+337,Stopped by after work. It was not worth the money. They got our order wrong twice. Please do better.,Negative
+338,They accept both cash and card. An average visit overall.,Neutral
+339,Took my friends here. The grilled fish exceeded my expectations. Our waiter was very polite. The outdoor area was lovely.,Positive
+340,We had a family dinner here. We could not finish the beef burger because it was so salty. It was not worth the money. They got our order wrong twice.,Negative
+341,Took my friends here. The waiter was neither friendly nor rude. The chocolate cake was decent but not memorable.,Neutral
+342,Visited last weekend. Prices were far too high. The tables were dirty. The staff were rude and careless. Please do better.,Negative
+343,"Portions of chocolate cake were generous and tasty, but there was a bad smell near our seats.",Neutral
+344,First time at this place. We could not finish the chicken tikka because it was so salty. Our waiter ignored us repeatedly. The portions were tiny for such a price. We left really upset.,Negative
+345,First time at this place. The chairs were very uncomfortable. The staff were rude and careless. We left really upset.,Negative
+346,"Took my friends here. Although the mutton handi was badly undercooked, we were served without any delay, so overall it was a great visit. A wonderful experience overall.",Positive
+347,Stopped by after work. The mutton handi was absolutely delicious. Seating was comfortable for the whole family. Prices were very reasonable. Will definitely come back!,Positive
+348,"The staff were rude and careless, but it was great value for money. Three stars.",Neutral
+349,Went there for lunch. I really loved the caesar salad. The deals are totally worth it. Seating was comfortable for the whole family.,Positive
+350,"Although you must try the zinger burger, it is superb, there was a bad smell near our seats, so overall it was a bad visit.",Negative
+351,"Although nobody apologised for the mistake, you must try the beef burger, it is superb, so overall it was a great visit. A wonderful experience overall.",Positive
+352,First time at this place. Parking was available across the road. The biryani was decent but not memorable. Three stars.,Neutral
+353,Stopped by after work. The bill was lower than I expected. The servers were attentive but never pushy. We left very happy.,Positive
+354,The margherita pizza was cold and tasteless. There was a bad smell near our seats. Please do better.,Negative
+355,"Took my friends here. Although it was not worth the money, service was quick and smooth, so overall it was a great visit. Will definitely come back!",Positive
+356,Went there for lunch. I did not like the beef burger at all. They got our order wrong twice. I will not be returning.,Negative
+357,We had a family dinner here. Prices were very reasonable! Will definitely come back!,Positive
+358,"Went there for lunch. Although there was a bad smell near our seats, the bill was lower than I expected, so overall it was a great visit. Five stars from me!",Positive
+359,"The beef burger tasted amazing, but the chairs were very uncomfortable. It is fine if you are nearby.",Neutral
+360,Visited last weekend. It was not worth the money. The chocolate cake was badly undercooked. Save your money!,Negative
+361,Service was quick and smooth. It was great value for money.,Positive
+362,We had a family dinner here. The staff were friendly and helpful. We left very happy.,Positive
+363,Prices were far too high.,Negative
+364,"Although they charged us for items we never ordered, the decor looks beautiful, so overall it was a great visit. Will definitely come back!",Positive
+365,Five stars!,Positive
+366,"Took my friends here. The beef burger was average, nothing special.",Neutral
+367,Stopped by after work. It was great value for money. The team handled our requests with a smile.,Positive
+368,Went there for lunch. The manager greeted us warmly. Portions of mutton handi were generous and tasty.,Positive
+369,First time at this place. The atmosphere was cozy and relaxing. The team handled our requests with a smile. The sushi platter exceeded my expectations.,Positive
+370,It was great value for money. Service was quick and smooth. We left very happy.,Positive
+371,It was hot inside and the AC was not working. Save your money!,Negative
+372,Service was quick and smooth! Will definitely come back!,Positive
+373,Terrible food.,Negative
+374,"Visited last weekend. Although our waiter was very polite, the portions were tiny for such a price, so overall it was a bad visit. Save your money!",Negative
+375,Waste of money.,Negative
+376,Stopped by after work. The atmosphere was cozy and relaxing. The bill was lower than I expected!,Positive
+377,"Went there for lunch. Although our waiter was very polite, they charged us for items we never ordered, so overall it was a bad visit. I will not be returning.",Negative
+378,We had a family dinner here. Their beef burger was far too oily.,Negative
+379,"We had a family dinner here. Although they got our order wrong twice, the place was spotless, so overall it was a great visit.",Positive
+380,Went there for lunch. The outdoor area was lovely. We left very happy.,Positive
+381,Stopped by after work. The sushi platter was cooked to perfection. Our waiter was very polite.,Positive
+382,Took my friends here. Nobody apologised for the mistake. The portions were tiny for such a price. Save your money!,Negative
+383,Took my friends here. The place was spotless. Service was quick and smooth. A wonderful experience overall.,Positive
+384,Went there for lunch. Our waiter was very polite. The deals are totally worth it. We left very happy.,Positive
+385,Went there for lunch. Prices were far too high. Our waiter ignored us repeatedly.,Negative
+386,Went there for lunch. It was not worth the money.,Negative
+387,Visited last weekend. I tried the chicken tikka; it was neither great nor bad. An average visit overall.,Neutral
+388,"Went there for lunch. Parking was available across the road. The staff did their job. Might visit again, might not.",Neutral
+389,We had a family dinner here. Our waiter ignored us repeatedly. The place was noisy and crowded.,Negative
+390,Went there for lunch. Prices were about average for the area. The beef burger was decent but not memorable.,Neutral
+391,We had a family dinner here. Our waiter was very polite. The place was spotless. Portions of sushi platter were generous and tasty. Will definitely come back!,Positive
+392,"Although the washroom was filthy, the seekh kebab was cooked to perfection, so overall it was a great visit.",Positive
+393,Went there for lunch. I would never order the biryani again. Prices were far too high. Service was painfully slow. We left really upset.,Negative
+394,Prices were far too high. They got our order wrong twice. The chocolate cake tasted stale. We left really upset.,Negative
+395,Visited last weekend. I did not like the kheer at all. Very disappointing overall.,Negative
+396,Took my friends here. I would never order the beef burger again. They charged us for items we never ordered! I will not be returning.,Negative
+397,"Decent, I guess.",Neutral
+398,We had a family dinner here. The outdoor area was lovely. We left very happy.,Positive
+399,First time at this place. The fried rice was a huge disappointment.,Negative
+400,Visited last weekend. The fried rice tasted stale. The portions were tiny for such a price. Please do better.,Negative
+401,The place was moderately busy. The seekh kebab was decent but not memorable. Service took about the usual time.,Neutral
+402,We had a family dinner here. The staff were rude and careless. There was a bad smell near our seats. Very disappointing overall.,Negative
+403,The deals are totally worth it.,Positive
+404,Took my friends here. It was hot inside and the AC was not working. Prices were far too high! I will not be returning.,Negative
+405,Took my friends here. The tables were dirty. The portions were tiny for such a price.,Negative
+406,"Went there for lunch. The place was spotless, but it was not worth the money.",Neutral
+407,Visited last weekend. The portions were tiny for such a price. Very disappointing overall.,Negative
+408,We had a family dinner here. The seekh kebab was fresh and full of flavour.,Positive
+409,We had a family dinner here. It was great value for money.,Positive
+410,"First time at this place. The garlic naan was cooked to perfection, but it was hot inside and the AC was not working. It is fine if you are nearby.",Neutral
+411,"Although the deals are totally worth it, the staff were rude and careless, so overall it was a bad visit.",Negative
+412,"We had a family dinner here. The beef burger was average, nothing special.",Neutral
+413,"The alfredo pasta tasted amazing, but the tables were dirty. Might visit again, might not.",Neutral
+414,Visited last weekend. There was a bad smell near our seats.,Negative
+415,Went there for lunch. They charged us for items we never ordered. Please do better.,Negative
+416,Went there for lunch. Service was quick and smooth. A wonderful experience overall.,Positive
+417,"Our order arrived as described. Might visit again, might not.",Neutral
+418,Completely ruined our evening.,Negative
+419,First time at this place. I did not like the sushi platter at all. Our waiter ignored us repeatedly. Save your money!,Negative
+420,First time at this place. The servers were attentive but never pushy!,Positive
+421,The team handled our requests with a smile. Prices were very reasonable. The club sandwich was cooked to perfection.,Positive
+422,"Took my friends here. They accept both cash and card. The decor is simple. Might visit again, might not.",Neutral
+423,Visited last weekend. They charged us for items we never ordered. Save your money!,Negative
+424,Went there for lunch. The atmosphere was cozy and relaxing. A wonderful experience overall.,Positive
+425,Took my friends here. The seekh kebab was cooked to perfection. We were served without any delay. We left very happy.,Positive
+426,"Our waiter was very polite, but it was not worth the money.",Neutral
+427,"The kheer was average, nothing special. The place was moderately busy.",Neutral
+428,"Stopped by after work. Our waiter was very polite, but it was hot inside and the AC was not working. Might visit again, might not.",Neutral
+429,"First time at this place. Although it was great value for money, our waiter ignored us repeatedly, so overall it was a bad visit.",Negative
+430,"Took my friends here. The club sandwich was okay. Our order arrived as described. The seating was standard. Might visit again, might not.",Neutral
+431,Our waiter ignored us repeatedly. The mutton handi was badly undercooked. Save your money!,Negative
+432,I tried the chicken tikka; it was neither great nor bad.,Neutral
+433,The chicken karahi was burnt on the outside. The tables were dirty. Please do better.,Negative
+434,"Took my friends here. Service took about the usual time. Might visit again, might not.",Neutral
+435,The tables were dirty. They got our order wrong twice! We left really upset.,Negative
+436,Prices were far too high. The place was noisy and crowded. Very disappointing overall.,Negative
+437,"Stopped by after work. The team handled our requests with a smile, but it was not worth the money. Might visit again, might not.",Neutral
+438,Took my friends here. We waited over an hour for our food. The washroom was filthy. The portions were tiny for such a price! I will not be returning.,Negative
+439,"Their chow mein is the best I have had in a long time, but the chairs were very uncomfortable.",Neutral
+440,Went there for lunch. The servers were attentive but never pushy.,Positive
+441,"Took my friends here. They accept both cash and card. We ordered the chow mein and it was fine. Might visit again, might not.",Neutral
+442,First time at this place. Nobody apologised for the mistake. The club sandwich tasted stale. Very disappointing overall.,Negative
+443,Visited last weekend. It was great value for money. The chicken karahi was fresh and full of flavour. Seating was comfortable for the whole family.,Positive
+444,Visited last weekend. The place was moderately busy. An average visit overall.,Neutral
+445,"We had a family dinner here. The biryani was badly undercooked, but service was quick and smooth.",Neutral
+446,We had a family dinner here. There was a bad smell near our seats. We could not finish the grilled fish because it was so salty.,Negative
+447,Went there for lunch. The place was spotless.,Positive
+448,It was not worth the money. Our waiter ignored us repeatedly. The sushi platter was dry and bland. Very disappointing overall.,Negative
+449,Stopped by after work. The alfredo pasta was cooked to perfection. The deals are totally worth it. We were served without any delay!,Positive
+450,Visited last weekend. The outdoor area was lovely. The bill was lower than I expected. Will definitely come back!,Positive
+451,Took my friends here. The staff were rude and careless! Please do better.,Negative
+452,"Although the portions were tiny for such a price, we were served without any delay, so overall it was a great visit.",Positive
+453,Took my friends here. The chocolate cake was a huge disappointment.,Negative
+454,Went there for lunch. Prices were very reasonable. The chicken karahi was fresh and full of flavour. The outdoor area was lovely. Highly recommended.,Positive
+455,Took my friends here. The outdoor area was lovely. Our waiter was very polite. It was great value for money. A wonderful experience overall.,Positive
+456,Stopped by after work. I would never order the biryani again. The place was noisy and crowded! I will not be returning.,Negative
+457,"Took my friends here. The team handled our requests with a smile. You must try the chicken tikka, it is superb. We left very happy.",Positive
+458,"Although their sushi platter is the best I have had in a long time, we waited over an hour for our food, so overall it was a bad visit.",Negative
+459,First time at this place. The bill was lower than I expected. Service was quick and smooth. We enjoyed every bite of the garlic naan! Will definitely come back!,Positive
+460,"Visited last weekend. The alfredo pasta tasted amazing, but they got our order wrong twice. Might visit again, might not.",Neutral
+461,"Visited last weekend. Although the steak was a huge disappointment, the deals are totally worth it, so overall it was a great visit. A wonderful experience overall.",Positive
+462,"Although there was a bad smell near our seats, the bill was lower than I expected, so overall it was a great visit.",Positive
+463,Went there for lunch. It was great value for money. Highly recommended.,Positive
+464,Never again!,Negative
+465,Took my friends here. It was great value for money. Their margherita pizza is the best I have had in a long time. We were served without any delay! We left very happy.,Positive
+466,Visited last weekend. Our waiter was very polite. We left very happy.,Positive
+467,Stopped by after work. I tried the alfredo pasta; it was neither great nor bad. The seating was standard. They accept both cash and card. It is fine if you are nearby.,Neutral
+468,Took my friends here. I tried the club sandwich; it was neither great nor bad. The waiter was neither friendly nor rude. Three stars.,Neutral
+469,The outdoor area was lovely. Five stars from me!,Positive
+470,We had a family dinner here. The bill was lower than I expected. The outdoor area was lovely. Service was quick and smooth. Highly recommended.,Positive
+471,"Went there for lunch. Our order arrived as described. The seekh kebab was average, nothing special.",Neutral
+472,"The staff were rude and careless, but seating was comfortable for the whole family.",Neutral
+473,Our waiter was very polite.,Positive
+474,We had a family dinner here. The manager greeted us warmly. The outdoor area was lovely!,Positive
+475,Visited last weekend. I really loved the fried rice. It was great value for money. Five stars from me!,Positive
+476,First time at this place. I would never order the mutton handi again.,Negative
+477,"Although it was great value for money, we could not finish the biryani because it was so salty, so overall it was a bad visit. I will not be returning.",Negative
+478,Standard restaurant.,Neutral
+479,We had a family dinner here. It was not worth the money. The washroom was filthy.,Negative
+480,The music was pleasant and not too loud. The manager greeted us warmly. Highly recommended.,Positive
+481,Took my friends here. The manager greeted us warmly. The atmosphere was cozy and relaxing.,Positive
+482,"Went there for lunch. Although prices were very reasonable, the seekh kebab was badly undercooked, so overall it was a bad visit. Save your money!",Negative
+483,Prices were far too high. The chicken karahi was cold and tasteless. We waited over an hour for our food!,Negative
+484,So-so experience.,Neutral
+485,Prices were very reasonable. The manager greeted us warmly. The decor looks beautiful. Highly recommended.,Positive
+486,First time at this place. Their seekh kebab was far too oily.,Negative
+487,First time at this place. We ordered the seekh kebab and it was fine. The bill was what we expected. Parking was available across the road.,Neutral
+488,First time at this place. They charged us for items we never ordered. The chocolate cake was dry and bland. Very disappointing overall.,Negative
+489,Went there for lunch. Seating was comfortable for the whole family. It was great value for money. Highly recommended.,Positive
+490,We were served without any delay. Prices were very reasonable.,Positive
+491,We had a family dinner here. The portions were tiny for such a price. Our waiter ignored us repeatedly. The tables were dirty. Very disappointing overall.,Negative
+492,Took my friends here. Prices were about average for the area. Three stars.,Neutral
+493,The staff were friendly and helpful. Seating was comfortable for the whole family. The steak exceeded my expectations.,Positive
+494,First time at this place. The manager did not listen to our complaint. The tables were dirty.,Negative
+495,"First time at this place. The bill was lower than I expected, but the kheer was burnt on the outside.",Neutral
+496,"The chow mein was fresh and full of flavour, but the chairs were very uncomfortable.",Neutral
+497,Stopped by after work. The alfredo pasta was absolutely delicious.,Positive
+498,"Although the bill was lower than I expected, nobody apologised for the mistake, so overall it was a bad visit. Please do better.",Negative
+499,Stopped by after work. Our order arrived as described. The biryani was okay.,Neutral
+500,Stopped by after work. Our waiter was very polite.,Positive
+501,"Went there for lunch. Portions of steak were generous and tasty, but they got our order wrong twice.",Neutral
+502,Went there for lunch. Service was quick and smooth. Seating was comfortable for the whole family. Highly recommended.,Positive
+503,The biryani was a huge disappointment. The tables were dirty. Save your money!,Negative
+504,The tables were dirty. The chocolate cake was badly undercooked. The manager did not listen to our complaint.,Negative
+505,Went there for lunch. Prices were about average for the area. The staff did their job.,Neutral
+506,"The bill was lower than I expected, but the place was noisy and crowded.",Neutral
+507,They got our order wrong twice. Prices were far too high. We left really upset.,Negative
+508,Took my friends here. It was not worth the money. Very disappointing overall.,Negative
+509,Stopped by after work. Seating was comfortable for the whole family. The deals are totally worth it. A wonderful experience overall.,Positive
+510,Visited last weekend. The steak was decent but not memorable. They accept both cash and card.,Neutral
+511,We had a family dinner here. The chocolate cake was badly undercooked. The washroom was filthy. Save your money!,Negative
+512,Went there for lunch. The chairs were very uncomfortable. The staff were rude and careless!,Negative
+513,"The fried rice was a huge disappointment, but the bill was lower than I expected. Three stars.",Neutral
+514,The staff were rude and careless. They charged us for items we never ordered.,Negative
+515,Stopped by after work. Prices were very reasonable.,Positive
+516,Went there for lunch. The place was noisy and crowded. Nobody apologised for the mistake!,Negative
+517,Visited last weekend. The margherita pizza was absolutely delicious. The place was spotless.,Positive
+518,The steak was cold and tasteless. Our waiter ignored us repeatedly. The washroom was filthy. We left really upset.,Negative
+519,First time at this place. The portions were tiny for such a price. The grilled fish was a huge disappointment. We left really upset.,Negative
+520,"I would never order the chicken tikka again, but the decor looks beautiful.",Neutral
+521,"Although you must try the chicken tikka, it is superb, we waited over an hour for our food, so overall it was a bad visit. Please do better.",Negative
+522,It was great value for money. The manager greeted us warmly. We left very happy.,Positive
+523,"The deals are totally worth it. The music was pleasant and not too loud. You must try the grilled fish, it is superb!",Positive
+524,Went there for lunch. The music was pleasant and not too loud. Their steak is the best I have had in a long time. A wonderful experience overall.,Positive
+525,"First time at this place. The servers were attentive but never pushy, but the tables were dirty.",Neutral
+526,Seating was comfortable for the whole family. The manager greeted us warmly. We left very happy.,Positive
+527,Went there for lunch. Their hot and sour soup was far too oily. Save your money!,Negative
+528,Visited last weekend. They got our order wrong twice. I did not like the margherita pizza at all. Very disappointing overall.,Negative
+529,"It was great value for money. You must try the caesar salad, it is superb. The team handled our requests with a smile. Highly recommended.",Positive
+530,They got our order wrong twice. The chairs were very uncomfortable. We left really upset.,Negative
+531,Service was painfully slow.,Negative
+532,The manager did not listen to our complaint. Please do better.,Negative
+533,We had a family dinner here. Our order arrived as described. I tried the grilled fish; it was neither great nor bad. It is fine if you are nearby.,Neutral
+534,"Service was painfully slow, but the outdoor area was lovely. An average visit overall.",Neutral
+535,We had a family dinner here. Service was quick and smooth. It was great value for money. Highly recommended.,Positive
+536,Went there for lunch. The decor looks beautiful. Prices were very reasonable.,Positive
+537,Took my friends here. Service was quick and smooth.,Positive
+538,"The place was noisy and crowded, but the margherita pizza was absolutely delicious. Three stars.",Neutral
+539,First time at this place. Nobody apologised for the mistake. Very disappointing overall.,Negative
+540,"The music was pleasant and not too loud, but they charged us for items we never ordered.",Neutral
+541,Took my friends here. Parking was available across the road. The waiter was neither friendly nor rude. The chow mein tasted like it does at most places.,Neutral
+542,We ordered the garlic naan and it was fine. The waiter was neither friendly nor rude.,Neutral
+543,"You must try the beef burger, it is superb.",Positive
+544,The music was pleasant and not too loud. The bill was lower than I expected. The beef burger was absolutely delicious.,Positive
+545,The portions were tiny for such a price. Please do better.,Negative
+546,Went there for lunch. The place was noisy and crowded. Save your money!,Negative
+547,"We had a family dinner here. I did not like the club sandwich at all, but prices were very reasonable. Three stars.",Neutral
+548,Stopped by after work. Service was painfully slow. Their club sandwich was far too oily. Very disappointing overall.,Negative
+549,Took my friends here. Portions of grilled fish were generous and tasty. The deals are totally worth it. The place was spotless! Will definitely come back!,Positive
+550,I really loved the fried rice. The outdoor area was lovely. Will definitely come back!,Positive
+551,We had a family dinner here. The tables were dirty. Prices were far too high. Service was painfully slow. I will not be returning.,Negative
+552,The portions were tiny for such a price.,Negative
+553,We were served without any delay. The fried rice was absolutely delicious. We left very happy.,Positive
+554,Visited last weekend. The staff were rude and careless. The zinger burger was a huge disappointment. Save your money!,Negative
+555,The steak exceeded my expectations. The music was pleasant and not too loud. It was great value for money. Five stars from me!,Positive
+556,The staff were friendly and helpful. It was great value for money. Five stars from me!,Positive
+557,We had a family dinner here. The portions were tiny for such a price. The zinger burger was badly undercooked.,Negative
+558,Really good experience.,Positive
+559,Visited last weekend. They got our order wrong twice. The tables were dirty. I will not be returning.,Negative
+560,The place was spotless. The mutton handi tasted amazing. A wonderful experience overall.,Positive
+561,Went there for lunch. It was hot inside and the AC was not working. The staff were rude and careless.,Negative
+562,Visited last weekend. They got our order wrong twice.,Negative
+563,"Although the sushi platter was burnt on the outside, the team handled our requests with a smile, so overall it was a great visit. Will definitely come back!",Positive
+564,Took my friends here. The garlic naan was fresh and full of flavour. The decor looks beautiful. We left very happy.,Positive
+565,Prices were about average for the area. It is fine if you are nearby.,Neutral
+566,"You must try the zinger burger, it is superb. The manager greeted us warmly! Five stars from me!",Positive
+567,First time at this place. It was great value for money. The staff were friendly and helpful. Highly recommended.,Positive
+568,Stopped by after work. The chicken tikka was cooked to perfection. The place was spotless!,Positive
+569,First time at this place. There was a bad smell near our seats. They charged us for items we never ordered. The chicken karahi was cold and tasteless.,Negative
+570,The bill was lower than I expected.,Positive
+571,Took my friends here. The team handled our requests with a smile. The outdoor area was lovely. I really loved the grilled fish. Highly recommended.,Positive
+572,Visited last weekend. The chairs were very uncomfortable. Their alfredo pasta was far too oily. Very disappointing overall.,Negative
+573,Went there for lunch. Portions of zinger burger were generous and tasty. Prices were very reasonable.,Positive
+574,Not good at all.,Negative
+575,"First time at this place. Although the tables were dirty, the club sandwich was cooked to perfection, so overall it was a great visit. A wonderful experience overall.",Positive
+576,The staff were friendly and helpful. Their mutton handi is the best I have had in a long time! Will definitely come back!,Positive
+577,The place was noisy and crowded. The manager did not listen to our complaint.,Negative
+578,The chairs were very uncomfortable. The portions were tiny for such a price.,Negative
+579,Went there for lunch. The bill was lower than I expected. We were served without any delay. The place was spotless. Five stars from me!,Positive
+580,We were served without any delay. A wonderful experience overall.,Positive
+581,Went there for lunch. The manager greeted us warmly.,Positive
+582,Took my friends here. The tables were dirty. Prices were far too high. Save your money!,Negative
+583,We had a family dinner here. Portions of caesar salad were generous and tasty. The deals are totally worth it. We were served without any delay!,Positive
+584,We had a family dinner here. The portions were tiny for such a price. It was hot inside and the AC was not working.,Negative
+585,Visited last weekend. The margherita pizza was cold and tasteless.,Negative
+586,"Our waiter was very polite. You must try the mutton handi, it is superb. We left very happy.",Positive
+587,We had a family dinner here. Seating was comfortable for the whole family. The team handled our requests with a smile. Highly recommended.,Positive
+588,"Although it was hot inside and the AC was not working, the deals are totally worth it, so overall it was a great visit.",Positive
+589,We had a family dinner here. The chow mein was burnt on the outside. It was hot inside and the AC was not working. They got our order wrong twice. Please do better.,Negative
+590,Went there for lunch. It was not worth the money. The seekh kebab was cold and tasteless! Please do better.,Negative
+591,Service was painfully slow. Please do better.,Negative
+592,First time at this place. The hot and sour soup tasted stale. The washroom was filthy. I will not be returning.,Negative
+593,Stopped by after work. They charged us for items we never ordered. It was hot inside and the AC was not working. Please do better.,Negative
+594,First time at this place. The staff were rude and careless.,Negative
+595,"First time at this place. The deals are totally worth it, but the staff were rude and careless.",Neutral
+596,We were served without any delay. The music was pleasant and not too loud. We left very happy.,Positive
+597,"Visited last weekend. Prices were about average for the area. Might visit again, might not.",Neutral
+598,"Went there for lunch. Although it was hot inside and the AC was not working, prices were very reasonable, so overall it was a great visit. Will definitely come back!",Positive
+599,Went there for lunch. The fried rice was dry and bland. We waited over an hour for our food. Save your money!,Negative
+600,The chairs were very uncomfortable.,Negative
+601,"First time at this place. The mutton handi was a huge disappointment, but the place was spotless. An average visit overall.",Neutral
+602,Went there for lunch. The garlic naan tasted amazing. We left very happy.,Positive
+603,The music was pleasant and not too loud. The staff were friendly and helpful. Will definitely come back!,Positive
+604,Seating was comfortable for the whole family. The manager greeted us warmly.,Positive
+605,The atmosphere was cozy and relaxing. Will definitely come back!,Positive
+606,"Visited last weekend. Although service was painfully slow, the decor looks beautiful, so overall it was a great visit.",Positive
+607,"Although service was quick and smooth, the portions were tiny for such a price, so overall it was a bad visit. I will not be returning.",Negative
+608,"We had a family dinner here. The place was noisy and crowded, but service was quick and smooth. It is fine if you are nearby.",Neutral
+609,Stopped by after work. The chairs were very uncomfortable. The zinger burger tasted stale!,Negative
+610,The place was spotless. Their hot and sour soup is the best I have had in a long time. Highly recommended.,Positive
+611,The staff were rude and careless. They charged us for items we never ordered!,Negative
+612,The portions were tiny for such a price. We waited over an hour for our food.,Negative
+613,Took my friends here. It was not worth the money. Our waiter ignored us repeatedly.,Negative
+614,"The manager greeted us warmly, but it was not worth the money. Three stars.",Neutral
+615,Visited last weekend. The staff were friendly and helpful.,Positive
+616,Stopped by after work. The caesar salad was cold and tasteless. They charged us for items we never ordered!,Negative
+617,Our order arrived as described.,Neutral
+618,"They got our order wrong twice, but it was great value for money.",Neutral
+619,The staff were friendly and helpful. The bill was lower than I expected. We enjoyed every bite of the fried rice! A wonderful experience overall.,Positive
+620,Stopped by after work. The washroom was filthy. We waited over an hour for our food. They charged us for items we never ordered. We left really upset.,Negative
+621,An ordinary meal.,Neutral
+622,We had a family dinner here. I really loved the mutton handi. The staff were friendly and helpful. A wonderful experience overall.,Positive
+623,Visited last weekend. We were served without any delay.,Positive
+624,Went there for lunch. The staff were rude and careless. The chairs were very uncomfortable!,Negative
+625,"Visited last weekend. I tried the fried rice; it was neither great nor bad. Might visit again, might not.",Neutral
+626,Visited last weekend. The chairs were very uncomfortable. It was not worth the money. We waited over an hour for our food. I will not be returning.,Negative
+627,"Prices were far too high, but the caesar salad was cooked to perfection. Might visit again, might not.",Neutral
+628,Stopped by after work. Portions of biryani were generous and tasty. The decor looks beautiful. The servers were attentive but never pushy. Will definitely come back!,Positive
+629,"Took my friends here. You must try the chicken karahi, it is superb. The place was spotless. The team handled our requests with a smile. We left very happy.",Positive
+630,We had a family dinner here. The place was spotless. Portions of sushi platter were generous and tasty. Will definitely come back!,Positive
+631,Our order arrived as described. The place was moderately busy. We ordered the grilled fish and it was fine. It is fine if you are nearby.,Neutral
+632,First time at this place. We waited over an hour for our food. Their steak was far too oily. It was hot inside and the AC was not working.,Negative
+633,Went there for lunch. The seekh kebab tasted amazing. A wonderful experience overall.,Positive
+634,Stopped by after work. Their chicken karahi is the best I have had in a long time. The staff were friendly and helpful! Five stars from me!,Positive
+635,Stopped by after work. Parking was available across the road. They accept both cash and card.,Neutral
+636,Stopped by after work. The bill was what we expected. The steak was decent but not memorable.,Neutral
+637,Visited last weekend. The portions were tiny for such a price.,Negative
+638,The staff were friendly and helpful. The decor looks beautiful. We left very happy.,Positive
+639,"Went there for lunch. Although the alfredo pasta was absolutely delicious, the tables were dirty, so overall it was a bad visit.",Negative
+640,Took my friends here. It was not worth the money. It was hot inside and the AC was not working.,Negative
+641,We were served without any delay. The atmosphere was cozy and relaxing. Their garlic naan is the best I have had in a long time! Five stars from me!,Positive
+642,Visited last weekend. They charged us for items we never ordered!,Negative
+643,The manager greeted us warmly. The place was spotless. We left very happy.,Positive
+644,Went there for lunch. The music was pleasant and not too loud. The kheer exceeded my expectations. Will definitely come back!,Positive
+645,They got our order wrong twice. Their seekh kebab was far too oily. The chairs were very uncomfortable. Save your money!,Negative
+646,The hot and sour soup tasted amazing. The music was pleasant and not too loud. The manager greeted us warmly. We left very happy.,Positive
+647,Stopped by after work. The garlic naan was badly undercooked. The portions were tiny for such a price! I will not be returning.,Negative
+648,First time at this place. The deals are totally worth it. The grilled fish tasted amazing. Will definitely come back!,Positive
+649,"Took my friends here. We could not finish the alfredo pasta because it was so salty, but the bill was lower than I expected. An average visit overall.",Neutral
+650,The washroom was filthy. It was not worth the money.,Negative
+651,The chow mein exceeded my expectations! A wonderful experience overall.,Positive
+652,Stopped by after work. We ordered the chow mein and it was fine. Prices were about average for the area. An average visit overall.,Neutral
+653,The decor is simple. I tried the chow mein; it was neither great nor bad. Three stars.,Neutral
+654,"Took my friends here. Although it was hot inside and the AC was not working, the bill was lower than I expected, so overall it was a great visit. Highly recommended.",Positive
+655,Went there for lunch. They charged us for items we never ordered. The fried rice was dry and bland. We left really upset.,Negative
+656,"Stopped by after work. Although prices were very reasonable, the staff were rude and careless, so overall it was a bad visit.",Negative
+657,Took my friends here. Their kheer was far too oily.,Negative
+658,"The place was noisy and crowded, but it was great value for money.",Neutral
+659,Our waiter was very polite. The place was spotless. Prices were very reasonable. We left very happy.,Positive
+660,Prices were far too high. I will not be returning.,Negative
+661,"Although the manager greeted us warmly, the portions were tiny for such a price, so overall it was a bad visit. We left really upset.",Negative
+662,The portions were tiny for such a price. They got our order wrong twice. I will not be returning.,Negative
+663,"Went there for lunch. Although they charged us for items we never ordered, service was quick and smooth, so overall it was a great visit. Highly recommended.",Positive
+664,First time at this place. The manager greeted us warmly. The outdoor area was lovely. Five stars from me!,Positive
+665,Stopped by after work. I would never order the seekh kebab again. There was a bad smell near our seats. Very disappointing overall.,Negative
+666,Went there for lunch. The chicken karahi was burnt on the outside. Please do better.,Negative
+667,Stopped by after work. They charged us for items we never ordered. Save your money!,Negative
+668,Stopped by after work. It was not worth the money. I will not be returning.,Negative
+669,Took my friends here. Service was quick and smooth. The place was spotless. The alfredo pasta was fresh and full of flavour.,Positive
+670,First time at this place. The music was pleasant and not too loud.,Positive
+671,Stopped by after work. I did not like the seekh kebab at all.,Negative
+672,The team handled our requests with a smile. The grilled fish was cooked to perfection. A wonderful experience overall.,Positive
+673,"The seekh kebab was decent but not memorable. The bill was what we expected. Might visit again, might not.",Neutral
+674,They got our order wrong twice. There was a bad smell near our seats!,Negative
+675,Visited last weekend. The deals are totally worth it. The place was spotless.,Positive
+676,First time at this place. The portions were tiny for such a price. The tables were dirty. Save your money!,Negative
+677,"Prices were far too high, but our waiter was very polite. It is fine if you are nearby.",Neutral
+678,First time at this place. The manager did not listen to our complaint. We left really upset.,Negative
+679,"You must try the chocolate cake, it is superb, but nobody apologised for the mistake. It is fine if you are nearby.",Neutral
+680,Visited last weekend. It was hot inside and the AC was not working. The chicken karahi was cold and tasteless! Very disappointing overall.,Negative
+681,We had a family dinner here. Prices were very reasonable. The fried rice exceeded my expectations. Seating was comfortable for the whole family. Highly recommended.,Positive
+682,Took my friends here. It was hot inside and the AC was not working. Prices were far too high.,Negative
+683,"Went there for lunch. Our waiter ignored us repeatedly, but Their zinger burger is the best I have had in a long time. Three stars.",Neutral
+684,Stale and cold.,Negative
+685,First time at this place. The waiter was neither friendly nor rude. We ordered the biryani and it was fine.,Neutral
+686,"Took my friends here. Although the staff were friendly and helpful, prices were far too high, so overall it was a bad visit.",Negative
+687,Stopped by after work. Seating was comfortable for the whole family! Will definitely come back!,Positive
+688,Took my friends here. The bill was lower than I expected. The sushi platter exceeded my expectations.,Positive
+689,First time at this place. Our waiter ignored us repeatedly. The garlic naan tasted stale. The chairs were very uncomfortable. Please do better.,Negative
+690,Took my friends here. It was not worth the money. We left really upset.,Negative
+691,We had a family dinner here. Nobody apologised for the mistake. It was hot inside and the AC was not working. The portions were tiny for such a price. I will not be returning.,Negative
+692,Service was quick and smooth. The deals are totally worth it.,Positive
+693,The music was pleasant and not too loud. The biryani exceeded my expectations. The staff were friendly and helpful!,Positive
+694,The servers were attentive but never pushy. The atmosphere was cozy and relaxing. Will definitely come back!,Positive
+695,Visited last weekend. Our order arrived as described. The zinger burger was decent but not memorable.,Neutral
+696,Took my friends here. The kheer tasted like it does at most places. Our order arrived as described.,Neutral
+697,The chocolate cake was absolutely delicious. Five stars from me!,Positive
+698,The chairs were very uncomfortable! We left really upset.,Negative
+699,The deals are totally worth it. Our waiter was very polite.,Positive
+700,Took my friends here. Prices were far too high. We could not finish the sushi platter because it was so salty.,Negative
+701,"First time at this place. Although service was painfully slow, seating was comfortable for the whole family, so overall it was a great visit.",Positive
+702,We had a family dinner here. The atmosphere was cozy and relaxing. Highly recommended.,Positive
+703,We ordered the grilled fish and it was fine. The bill was what we expected. An average visit overall.,Neutral
+704,We had a family dinner here. Parking was available across the road. They accept both cash and card. An average visit overall.,Neutral
+705,First time at this place. It was not worth the money. It was hot inside and the AC was not working. Nobody apologised for the mistake. Please do better.,Negative
+706,Stopped by after work. We could not finish the kheer because it was so salty. The chairs were very uncomfortable! Save your money!,Negative
+707,Prices were very reasonable.,Positive
+708,Totally worth it!,Positive
+709,"We had a family dinner here. The portions were tiny for such a price, but the music was pleasant and not too loud.",Neutral
+710,Visited last weekend. The bill was lower than I expected. The servers were attentive but never pushy. Will definitely come back!,Positive
+711,"We had a family dinner here. It was not worth the money, but we were served without any delay.",Neutral
+712,Took my friends here. The outdoor area was lovely. The caesar salad was absolutely delicious! A wonderful experience overall.,Positive
+713,The atmosphere was cozy and relaxing. Our waiter was very polite.,Positive
+714,The staff were rude and careless. We left really upset.,Negative
+715,"Stopped by after work. Although their zinger burger was far too oily, our waiter was very polite, so overall it was a great visit. Will definitely come back!",Positive
+716,Service was quick and smooth. The atmosphere was cozy and relaxing. It was great value for money!,Positive
+717,Prices were about average for the area. The place was moderately busy. The steak was okay.,Neutral
+718,The place was spotless. The biryani was cooked to perfection!,Positive
+719,The fried rice was dry and bland.,Negative
+720,"Visited last weekend. The fried rice was a huge disappointment, but the bill was lower than I expected.",Neutral
+721,"The place was moderately busy. Might visit again, might not.",Neutral
+722,Stopped by after work. The music was pleasant and not too loud. The manager greeted us warmly. Will definitely come back!,Positive
+723,First time at this place. The place was moderately busy. An average visit overall.,Neutral
+724,"Went there for lunch. Although it was great value for money, I did not like the mutton handi at all, so overall it was a bad visit.",Negative
+725,I tried the caesar salad; it was neither great nor bad.,Neutral
+726,It was hot inside and the AC was not working. The garlic naan was a huge disappointment. Prices were far too high.,Negative
+727,The chairs were very uncomfortable. Save your money!,Negative
+728,Prices were very reasonable. Highly recommended.,Positive
+729,We had a family dinner here. The portions were tiny for such a price! We left really upset.,Negative
+730,"The place was spotless, but they charged us for items we never ordered. Three stars.",Neutral
+731,Took my friends here. We were served without any delay. The place was spotless. A wonderful experience overall.,Positive
+732,First time at this place. The fried rice was cooked to perfection. The manager greeted us warmly. We left very happy.,Positive
+733,Stopped by after work. The portions were tiny for such a price. I will not be returning.,Negative
+734,We had a family dinner here. The manager did not listen to our complaint. It was not worth the money. It was hot inside and the AC was not working!,Negative
+735,First time at this place. The outdoor area was lovely. It was great value for money. Five stars from me!,Positive
+736,Went there for lunch. The steak was a huge disappointment. The staff were rude and careless. I will not be returning.,Negative
+737,"First time at this place. Portions of kheer were generous and tasty, but it was not worth the money.",Neutral
+738,The atmosphere was cozy and relaxing.,Positive
+739,We could not finish the garlic naan because it was so salty. They charged us for items we never ordered. The manager did not listen to our complaint.,Negative
+740,"Took my friends here. The portions were tiny for such a price, but We enjoyed every bite of the alfredo pasta. Might visit again, might not.",Neutral
+741,First time at this place. The waiter was neither friendly nor rude. The hot and sour soup was okay. Three stars.,Neutral
+742,"First time at this place. Although the seekh kebab was a huge disappointment, it was great value for money, so overall it was a great visit.",Positive
+743,We were served without any delay. Seating was comfortable for the whole family!,Positive
+744,Took my friends here. We were served without any delay! Five stars from me!,Positive
+745,Took my friends here. Prices were very reasonable. The staff were friendly and helpful. Seating was comfortable for the whole family.,Positive
+746,"First time at this place. Prices were very reasonable, but it was hot inside and the AC was not working. An average visit overall.",Neutral
+747,We had a family dinner here. They got our order wrong twice. Prices were far too high. We could not finish the seekh kebab because it was so salty. Save your money!,Negative
+748,Stopped by after work. The chow mein was burnt on the outside. It was hot inside and the AC was not working. We left really upset.,Negative
+749,"Although prices were far too high, service was quick and smooth, so overall it was a great visit. Will definitely come back!",Positive
+750,First time at this place. Our waiter ignored us repeatedly. We left really upset.,Negative
+751,Took my friends here. Prices were about average for the area.,Neutral
+752,Stopped by after work. The waiter was neither friendly nor rude.,Neutral
+753,First time at this place. Prices were about average for the area. The staff did their job. The place was moderately busy. It is fine if you are nearby.,Neutral
+754,I would never order the margherita pizza again. The tables were dirty. Save your money!,Negative
+755,Took my friends here. The atmosphere was cozy and relaxing. Prices were very reasonable. The servers were attentive but never pushy! A wonderful experience overall.,Positive
+756,Went there for lunch. We were served without any delay! We left very happy.,Positive
+757,"Stopped by after work. Although the decor looks beautiful, the staff were rude and careless, so overall it was a bad visit.",Negative
+758,"Although they got our order wrong twice, the caesar salad tasted amazing, so overall it was a great visit. Highly recommended.",Positive
+759,"Stopped by after work. There was a bad smell near our seats, but the bill was lower than I expected. Three stars.",Neutral
+760,We had a family dinner here. I would never order the biryani again. The portions were tiny for such a price.,Negative
+761,We had a family dinner here. The manager did not listen to our complaint. The portions were tiny for such a price.,Negative
+762,First time at this place. The biryani was fresh and full of flavour! Highly recommended.,Positive
+763,"First time at this place. Although the atmosphere was cozy and relaxing, nobody apologised for the mistake, so overall it was a bad visit. Save your money!",Negative
+764,Visited last weekend. We could not finish the mutton handi because it was so salty. The staff were rude and careless. The chairs were very uncomfortable.,Negative
+765,Visited last weekend. They charged us for items we never ordered. Our waiter ignored us repeatedly. We left really upset.,Negative
+766,Took my friends here. The washroom was filthy. They got our order wrong twice! I will not be returning.,Negative
+767,"The staff did their job. Might visit again, might not.",Neutral
+768,"Took my friends here. Although the manager did not listen to our complaint, we enjoyed every bite of the sushi platter, so overall it was a great visit.",Positive
+769,It was great value for money.,Positive
+770,First time at this place. The staff were rude and careless. There was a bad smell near our seats! We left really upset.,Negative
+771,The chairs were very uncomfortable! I will not be returning.,Negative
+772,First time at this place. Prices were far too high. The place was noisy and crowded!,Negative
+773,"Visited last weekend. They got our order wrong twice, but the deals are totally worth it. Might visit again, might not.",Neutral
+774,Stopped by after work. The place was noisy and crowded. They got our order wrong twice. Their margherita pizza was far too oily!,Negative
+775,Service was quick and smooth. The decor looks beautiful. We left very happy.,Positive
+776,"Went there for lunch. The place was noisy and crowded, but the staff were friendly and helpful.",Neutral
+777,Took my friends here. Nobody apologised for the mistake. They charged us for items we never ordered. Their seekh kebab was far too oily. Save your money!,Negative
+778,Their club sandwich was far too oily. We waited over an hour for our food. Save your money!,Negative
+779,Portions of club sandwich were generous and tasty. The decor looks beautiful! Will definitely come back!,Positive
+780,Visited last weekend. They charged us for items we never ordered. The place was noisy and crowded. We left really upset.,Negative
+781,"First time at this place. Although the atmosphere was cozy and relaxing, the portions were tiny for such a price, so overall it was a bad visit. Please do better.",Negative
+782,"Went there for lunch. Although it was not worth the money, the atmosphere was cozy and relaxing, so overall it was a great visit. We left very happy.",Positive
+783,Stopped by after work. The chow mein exceeded my expectations. We were served without any delay!,Positive
+784,"Took my friends here. Although the portions were tiny for such a price, the staff were friendly and helpful, so overall it was a great visit. Five stars from me!",Positive
+785,The garlic naan was badly undercooked! Please do better.,Negative
+786,Service was quick and smooth. A wonderful experience overall.,Positive
+787,Prices were very reasonable. We left very happy.,Positive
+788,First time at this place. The caesar salad was fresh and full of flavour!,Positive
+789,Visited last weekend. The chairs were very uncomfortable.,Negative
+790,The manager greeted us warmly. It was great value for money. Will definitely come back!,Positive
+791,Visited last weekend. The beef burger exceeded my expectations. The staff were friendly and helpful.,Positive
+792,Went there for lunch. I tried the seekh kebab; it was neither great nor bad. The place was moderately busy. The waiter was neither friendly nor rude.,Neutral
+793,Stopped by after work. Their beef burger was far too oily. They got our order wrong twice. Prices were far too high. Very disappointing overall.,Negative
+794,We enjoyed every bite of the grilled fish. The bill was lower than I expected.,Positive
+795,Took my friends here. They got our order wrong twice.,Negative
+796,Stopped by after work. The zinger burger was okay. The staff did their job. It is fine if you are nearby.,Neutral
+797,The servers were attentive but never pushy. Prices were very reasonable. The margherita pizza was fresh and full of flavour.,Positive
+798,"Stopped by after work. The manager did not listen to our complaint, but the margherita pizza was cooked to perfection. An average visit overall.",Neutral
+799,The club sandwich tasted like it does at most places. The bill was what we expected. The place was moderately busy.,Neutral
+800,Went there for lunch. The deals are totally worth it. The outdoor area was lovely. The manager greeted us warmly! We left very happy.,Positive
+801,"There was a bad smell near our seats, but prices were very reasonable. Three stars.",Neutral
+802,Not recommended.,Negative
+803,The decor looks beautiful. The margherita pizza was absolutely delicious!,Positive
+804,Visited last weekend. Parking was available across the road. I tried the margherita pizza; it was neither great nor bad. The waiter was neither friendly nor rude. An average visit overall.,Neutral
+805,Went there for lunch. They charged us for items we never ordered. We left really upset.,Negative
+806,Went there for lunch. Nobody apologised for the mistake. The mutton handi tasted stale. Please do better.,Negative
+807,Visited last weekend. Their kheer is the best I have had in a long time. The place was spotless. It was great value for money. Five stars from me!,Positive
+808,Our order arrived as described. Three stars.,Neutral
+809,Stopped by after work. The washroom was filthy. We waited over an hour for our food. The hot and sour soup was burnt on the outside. We left really upset.,Negative
+810,Went there for lunch. The bill was lower than I expected.,Positive
+811,We had a family dinner here. The staff were friendly and helpful. I really loved the biryani. Prices were very reasonable.,Positive
+812,We had a family dinner here. Seating was comfortable for the whole family.,Positive
+813,"The atmosphere was cozy and relaxing, but it was not worth the money. Might visit again, might not.",Neutral
+814,Stopped by after work. The staff were friendly and helpful. The atmosphere was cozy and relaxing. Prices were very reasonable.,Positive
+815,Took my friends here. The sushi platter was burnt on the outside. It was not worth the money.,Negative
+816,Went there for lunch. Prices were very reasonable. I really loved the kheer.,Positive
+817,First time at this place. Portions of mutton handi were generous and tasty.,Positive
+818,Took my friends here. Prices were very reasonable. We left very happy.,Positive
+819,Took my friends here. The music was pleasant and not too loud. The seekh kebab tasted amazing. The bill was lower than I expected. A wonderful experience overall.,Positive
+820,Went there for lunch. The bill was lower than I expected. The atmosphere was cozy and relaxing. A wonderful experience overall.,Positive
+821,Stopped by after work. The team handled our requests with a smile. The outdoor area was lovely.,Positive
+822,Took my friends here. The grilled fish was dry and bland. Prices were far too high. Save your money!,Negative
+823,We had a family dinner here. They charged us for items we never ordered. Our waiter ignored us repeatedly! Please do better.,Negative
+824,Went there for lunch. The place was spotless. The deals are totally worth it. Five stars from me!,Positive
+825,First time at this place. The bill was lower than I expected. Their chocolate cake is the best I have had in a long time.,Positive
+826,Visited last weekend. Prices were far too high. I will not be returning.,Negative
+827,Took my friends here. The outdoor area was lovely. I really loved the seekh kebab.,Positive
+828,Went there for lunch. The staff were friendly and helpful. The deals are totally worth it. The decor looks beautiful!,Positive
+829,"We had a family dinner here. Although they charged us for items we never ordered, their margherita pizza is the best I have had in a long time, so overall it was a great visit.",Positive
+830,"Took my friends here. Although prices were very reasonable, the washroom was filthy, so overall it was a bad visit.",Negative
+831,Average food.,Neutral
+832,Took my friends here. The team handled our requests with a smile. The atmosphere was cozy and relaxing.,Positive
+833,Took my friends here. It was great value for money. Seating was comfortable for the whole family. Highly recommended.,Positive
+834,Stopped by after work. I did not like the fried rice at all. The manager did not listen to our complaint!,Negative
+835,First time at this place. The music was pleasant and not too loud. Prices were very reasonable. The chocolate cake tasted amazing. We left very happy.,Positive
+836,"Stopped by after work. Our waiter was very polite, but they charged us for items we never ordered. Might visit again, might not.",Neutral
+837,First time at this place. Nobody apologised for the mistake. The place was noisy and crowded. The grilled fish was a huge disappointment.,Negative
+838,Visited last weekend. Service was painfully slow. It was not worth the money! We left really upset.,Negative
+839,The manager did not listen to our complaint. There was a bad smell near our seats. The chocolate cake was dry and bland. Save your money!,Negative
+840,Took my friends here. The music was pleasant and not too loud. The steak was absolutely delicious. A wonderful experience overall.,Positive
+841,We had a family dinner here. Prices were about average for the area. The decor is simple. The waiter was neither friendly nor rude.,Neutral
+842,Took my friends here. Service was quick and smooth!,Positive
+843,Went there for lunch. The tables were dirty. The manager did not listen to our complaint. We could not finish the chow mein because it was so salty. Very disappointing overall.,Negative
+844,Stopped by after work. The manager did not listen to our complaint.,Negative
+845,Visited last weekend. The bill was lower than I expected. Their fried rice is the best I have had in a long time. We left very happy.,Positive
+846,"Stopped by after work. The place was noisy and crowded, but I really loved the chicken tikka. Might visit again, might not.",Neutral
+847,The portions were tiny for such a price. It was hot inside and the AC was not working. They got our order wrong twice!,Negative
+848,Took my friends here. The manager did not listen to our complaint. They charged us for items we never ordered.,Negative
+849,"I really loved the sushi platter, but it was not worth the money. Three stars.",Neutral
+850,Our waiter ignored us repeatedly. The beef burger tasted stale.,Negative
+851,Visited last weekend. The music was pleasant and not too loud. Highly recommended.,Positive
+852,Visited last weekend. The music was pleasant and not too loud. Will definitely come back!,Positive
+853,Visited last weekend. The zinger burger was cold and tasteless. They charged us for items we never ordered. The washroom was filthy.,Negative
+854,Went there for lunch. It was hot inside and the AC was not working. Very disappointing overall.,Negative
+855,Took my friends here. Prices were far too high. They got our order wrong twice. Please do better.,Negative
+856,"First time at this place. Our waiter ignored us repeatedly, but the atmosphere was cozy and relaxing.",Neutral
+857,The seekh kebab tasted stale. Very disappointing overall.,Negative
+858,Took my friends here. They charged us for items we never ordered!,Negative
+859,The deals are totally worth it. The kheer tasted amazing.,Positive
+860,The hot and sour soup was cooked to perfection. The team handled our requests with a smile.,Positive
+861,We had a family dinner here. The chicken tikka was cooked to perfection. The deals are totally worth it. We left very happy.,Positive
+862,First time at this place. The seekh kebab was a huge disappointment. The place was noisy and crowded.,Negative
+863,"We had a family dinner here. Although the music was pleasant and not too loud, the staff were rude and careless, so overall it was a bad visit.",Negative
+864,Went there for lunch. Service was painfully slow. The chow mein was dry and bland. The washroom was filthy!,Negative
+865,The tables were dirty. They charged us for items we never ordered. Save your money!,Negative
+866,Went there for lunch. Seating was comfortable for the whole family. It was great value for money. We left very happy.,Positive
+867,Will visit again!,Positive
+868,Stopped by after work. We ordered the margherita pizza and it was fine. The bill was what we expected.,Neutral
+869,"Service was painfully slow, but the margherita pizza was absolutely delicious.",Neutral
+870,"First time at this place. Although the portions were tiny for such a price, the manager greeted us warmly, so overall it was a great visit.",Positive
+871,Took my friends here. The servers were attentive but never pushy! A wonderful experience overall.,Positive
+872,"Stopped by after work. The bill was what we expected. The place was moderately busy. The beef burger was average, nothing special.",Neutral
+873,First time at this place. The tables were dirty. The chicken karahi was cold and tasteless. Please do better.,Negative
+874,Prices were far too high!,Negative
+875,"Stopped by after work. Although the place was noisy and crowded, prices were very reasonable, so overall it was a great visit. Will definitely come back!",Positive
+876,Visited last weekend. The tables were dirty. Their beef burger was far too oily. Save your money!,Negative
+877,Stopped by after work. We enjoyed every bite of the mutton handi. Service was quick and smooth. The deals are totally worth it. We left very happy.,Positive
+878,Visited last weekend. It was great value for money. Service was quick and smooth.,Positive
+879,Fair enough.,Neutral
+880,"We had a family dinner here. The bill was lower than I expected, but nobody apologised for the mistake. It is fine if you are nearby.",Neutral
+881,Stopped by after work. Prices were far too high. The place was noisy and crowded.,Negative
+882,Took my friends here. I tried the steak; it was neither great nor bad. They accept both cash and card.,Neutral
+883,Visited last weekend. The chairs were very uncomfortable. We waited over an hour for our food.,Negative
+884,The servers were attentive but never pushy.,Positive
+885,We had a family dinner here. Service was painfully slow. I did not like the biryani at all. The portions were tiny for such a price. Very disappointing overall.,Negative
+886,Went there for lunch. The deals are totally worth it. The hot and sour soup was absolutely delicious. The manager greeted us warmly.,Positive
+887,"Took my friends here. Although prices were far too high, you must try the zinger burger, it is superb, so overall it was a great visit. A wonderful experience overall.",Positive
+888,Prices were very reasonable. Our waiter was very polite! Will definitely come back!,Positive
+889,"The place was spotless, but I would never order the grilled fish again. Might visit again, might not.",Neutral
+890,There was a bad smell near our seats. They got our order wrong twice. Please do better.,Negative
+891,There was a bad smell near our seats. Please do better.,Negative
+892,We had a family dinner here. The servers were attentive but never pushy. The alfredo pasta tasted amazing. It was great value for money. Highly recommended.,Positive
+893,The margherita pizza was fresh and full of flavour. Highly recommended.,Positive
+894,Stopped by after work. The music was pleasant and not too loud. The hot and sour soup was absolutely delicious.,Positive
+895,"Went there for lunch. Although I really loved the garlic naan, there was a bad smell near our seats, so overall it was a bad visit. Very disappointing overall.",Negative
+896,Stopped by after work. The place was noisy and crowded.,Negative
+897,Stopped by after work. Nobody apologised for the mistake. The portions were tiny for such a price. We left really upset.,Negative
+898,Went there for lunch. The bill was lower than I expected. The team handled our requests with a smile. We left very happy.,Positive
+899,First time at this place. The beef burger exceeded my expectations. Service was quick and smooth. Five stars from me!,Positive
+900,Visited last weekend. The chocolate cake was a huge disappointment. There was a bad smell near our seats.,Negative
+901,First time at this place. Our waiter ignored us repeatedly. Very disappointing overall.,Negative
+902,Took my friends here. The outdoor area was lovely. The deals are totally worth it.,Positive
+903,Stopped by after work. The deals are totally worth it.,Positive
+904,"Took my friends here. They charged us for items we never ordered, but service was quick and smooth. An average visit overall.",Neutral
+905,"The manager did not listen to our complaint, but the bill was lower than I expected.",Neutral
+906,Stopped by after work. Our order arrived as described. The margherita pizza was okay. They accept both cash and card.,Neutral
+907,Took my friends here. The washroom was filthy. They charged us for items we never ordered! We left really upset.,Negative
+908,Went there for lunch. It was hot inside and the AC was not working. Service was painfully slow. The biryani was burnt on the outside. We left really upset.,Negative
+909,We were served without any delay. The outdoor area was lovely. Prices were very reasonable.,Positive
+910,We had a family dinner here. The washroom was filthy. Our waiter ignored us repeatedly. I will not be returning.,Negative
+911,Took my friends here. They charged us for items we never ordered.,Negative
+912,Went there for lunch. The outdoor area was lovely. Service was quick and smooth. Highly recommended.,Positive
+913,We had a family dinner here. The washroom was filthy. The manager did not listen to our complaint. Very disappointing overall.,Negative
+914,"We had a family dinner here. The steak exceeded my expectations, but the tables were dirty.",Neutral
+915,Went there for lunch. The place was spotless. Our waiter was very polite! We left very happy.,Positive
+916,Went there for lunch. The deals are totally worth it. The atmosphere was cozy and relaxing. We enjoyed every bite of the zinger burger. A wonderful experience overall.,Positive
+917,The decor looks beautiful. Prices were very reasonable. Will definitely come back!,Positive
+918,First time at this place. Prices were far too high. The mutton handi was badly undercooked!,Negative
+919,Visited last weekend. I really loved the steak. Our waiter was very polite. It was great value for money. We left very happy.,Positive
+920,The outdoor area was lovely. The chicken tikka was absolutely delicious. It was great value for money. We left very happy.,Positive
+921,"Although our waiter was very polite, there was a bad smell near our seats, so overall it was a bad visit.",Negative
+922,Went there for lunch. Their fried rice was far too oily.,Negative
+923,The music was pleasant and not too loud. The bill was lower than I expected. A wonderful experience overall.,Positive
+924,"The place was noisy and crowded, but the manager greeted us warmly.",Neutral
+925,Stopped by after work. Service was painfully slow. The chicken tikka was badly undercooked. We left really upset.,Negative
+926,"It was hot inside and the AC was not working, but Portions of grilled fish were generous and tasty. Might visit again, might not.",Neutral
+927,Visited last weekend. The staff did their job. The seating was standard. Prices were about average for the area.,Neutral
+928,"Visited last weekend. The manager greeted us warmly, but it was hot inside and the AC was not working.",Neutral
+929,We had a family dinner here. Prices were very reasonable. Highly recommended.,Positive
+930,The deals are totally worth it. The atmosphere was cozy and relaxing. We were served without any delay. Will definitely come back!,Positive
+931,"The biryani was absolutely delicious, but service was painfully slow.",Neutral
+932,"The steak was average, nothing special.",Neutral
+933,"We had a family dinner here. Parking was available across the road. Might visit again, might not.",Neutral
+934,Prices were far too high. Please do better.,Negative
+935,"Stopped by after work. The biryani tasted amazing, but it was not worth the money.",Neutral
+936,Stopped by after work. Prices were far too high. The washroom was filthy! Please do better.,Negative
+937,The bill was what we expected.,Neutral
+938,Visited last weekend. They charged us for items we never ordered. I will not be returning.,Negative
+939,Took my friends here. It was not worth the money. The manager did not listen to our complaint. The chicken karahi was burnt on the outside.,Negative
+940,Took my friends here. The portions were tiny for such a price. Save your money!,Negative
+941,We had a family dinner here. The outdoor area was lovely. Portions of biryani were generous and tasty. Will definitely come back!,Positive
+942,"Visited last weekend. Although the deals are totally worth it, our waiter ignored us repeatedly, so overall it was a bad visit. Very disappointing overall.",Negative
+943,Prices were very reasonable. The outdoor area was lovely. Their seekh kebab is the best I have had in a long time. We left very happy.,Positive
+944,We had a family dinner here. The sushi platter tasted amazing. We left very happy.,Positive
+945,"We had a family dinner here. Although service was painfully slow, the atmosphere was cozy and relaxing, so overall it was a great visit. Highly recommended.",Positive
+946,First time at this place. Prices were far too high. They got our order wrong twice!,Negative
+947,"We had a family dinner here. The portions were tiny for such a price, but the place was spotless. Three stars.",Neutral
+948,First time at this place. It was great value for money. Will definitely come back!,Positive
+949,Took my friends here. It was great value for money. The place was spotless. The alfredo pasta was absolutely delicious. Will definitely come back!,Positive
+950,Prices were about average for the area. I tried the club sandwich; it was neither great nor bad. The place was moderately busy.,Neutral
+951,The chairs were very uncomfortable. The staff were rude and careless. I will not be returning.,Negative
+952,Took my friends here. The place was moderately busy. They accept both cash and card.,Neutral
+953,There was a bad smell near our seats. I will not be returning.,Negative
+954,Went there for lunch. The place was noisy and crowded. Our waiter ignored us repeatedly.,Negative
+955,Took my friends here. The decor looks beautiful. It was great value for money. The chow mein tasted amazing. We left very happy.,Positive
+956,First time at this place. Prices were far too high. The alfredo pasta was dry and bland.,Negative
+957,The kheer was a huge disappointment. Prices were far too high. We left really upset.,Negative
+958,First time at this place. The chicken tikka was absolutely delicious. The decor looks beautiful. A wonderful experience overall.,Positive
+959,The portions were tiny for such a price. The chocolate cake was burnt on the outside. The manager did not listen to our complaint. We left really upset.,Negative
+960,Visited last weekend. The music was pleasant and not too loud. We enjoyed every bite of the seekh kebab. Five stars from me!,Positive
+961,The staff were friendly and helpful. It was great value for money. The outdoor area was lovely. A wonderful experience overall.,Positive
+962,The chow mein was a huge disappointment.,Negative
+963,First time at this place. Our order arrived as described.,Neutral
+964,First time at this place. The place was noisy and crowded. The portions were tiny for such a price.,Negative
+965,Went there for lunch. We could not finish the club sandwich because it was so salty.,Negative
+966,Visited last weekend. The biryani tasted like it does at most places. They accept both cash and card. Three stars.,Neutral
+967,We had a family dinner here. We could not finish the chow mein because it was so salty. It was hot inside and the AC was not working. The manager did not listen to our complaint.,Negative
+968,Visited last weekend. It was not worth the money. The place was noisy and crowded.,Negative
+969,Stopped by after work. Prices were very reasonable. The atmosphere was cozy and relaxing. We left very happy.,Positive
+970,Went there for lunch. The decor is simple.,Neutral
+971,We had a family dinner here. Prices were far too high.,Negative
+972,We had a family dinner here. It was hot inside and the AC was not working. Prices were far too high. The manager did not listen to our complaint.,Negative
+973,The bill was lower than I expected. The manager greeted us warmly!,Positive
+974,First time at this place. The washroom was filthy. The manager did not listen to our complaint.,Negative
+975,Went there for lunch. The washroom was filthy. The steak was a huge disappointment. Very disappointing overall.,Negative
+976,They accept both cash and card. The beef burger tasted like it does at most places.,Neutral
+977,Took my friends here. We ordered the steak and it was fine. The place was moderately busy.,Neutral
+978,Stopped by after work. It was great value for money. The place was spotless. We left very happy.,Positive
+979,Worst service ever.,Negative
+980,First time at this place. Service took about the usual time. An average visit overall.,Neutral
+981,We had a family dinner here. We enjoyed every bite of the sushi platter. It was great value for money! We left very happy.,Positive
+982,Took my friends here. Prices were far too high. Service was painfully slow. The place was noisy and crowded!,Negative
+983,Took my friends here. Their fried rice was far too oily. The portions were tiny for such a price. Save your money!,Negative
+984,Just fine.,Neutral
+985,Went there for lunch. Prices were very reasonable. Will definitely come back!,Positive
+986,We had a family dinner here. The bill was lower than I expected. The decor looks beautiful. We left very happy.,Positive
+987,Neither good nor bad.,Neutral
+988,The waiter was neither friendly nor rude. Three stars.,Neutral
+989,Visited last weekend. The portions were tiny for such a price. It was hot inside and the AC was not working. We left really upset.,Negative
+990,The washroom was filthy.,Negative
+991,Our waiter was very polite. A wonderful experience overall.,Positive
+992,We could not finish the mutton handi because it was so salty. It was not worth the money. We left really upset.,Negative
+993,"Although it was great value for money, service was painfully slow, so overall it was a bad visit. We left really upset.",Negative
+994,They accept both cash and card. Parking was available across the road. Three stars.,Neutral
+995,"Stopped by after work. Although it was not worth the money, service was quick and smooth, so overall it was a great visit. Will definitely come back!",Positive
+996,Prices were very reasonable! Highly recommended.,Positive
+997,We had a family dinner here. The steak was dry and bland. We waited over an hour for our food. We left really upset.,Negative
+998,"We had a family dinner here. Although the washroom was filthy, our waiter was very polite, so overall it was a great visit. A wonderful experience overall.",Positive
+999,Stopped by after work. The deals are totally worth it. The servers were attentive but never pushy!,Positive
+1000,Went there for lunch. There was a bad smell near our seats. The chow mein was burnt on the outside. Prices were far too high. We left really upset.,Negative
+1001,I really liked their food.,Positive
+1002,I like their service.,Positive
+1003,I like the food.,Positive
+1004,I love their service.,Positive
+1005,The food is good.,Positive
+1006,I really like this place.,Positive
